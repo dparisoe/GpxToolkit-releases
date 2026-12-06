@@ -50,7 +50,7 @@ their phone number and address onto your Garmin.
 
 ## Everything in one place
 - **Trip library:** your trips are plain GPX files in folders, saved automatically.
-- **Editing:** edit tracks, routes and waypoints on the map; merge, reverse, and turn a recorded track into a route.
+- **Editing:** start a route by right-clicking the map (or New route above the list, or right-click a trip), edit tracks, routes and waypoints on the map; merge, reverse, and turn a recorded track into a route.
 - **Loop rides:** a ride out and back to your start, of the length you pick, from the Loop ride button.
 - **3D terrain:** tilt the map over the hills.
 - **Elevation profile:** climbs and descents along a route or track.
